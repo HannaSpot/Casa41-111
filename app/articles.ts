@@ -654,7 +654,7 @@ export const spanishArticles: Article[] = [
         heading: "Una casa amplia disponible en Altos de Cabecera",
         paragraphs: [
           "Casa 41·111 tiene aproximadamente 540 m² construidos, siete habitaciones, cinco baños, terraza, patios interiores y un local independiente actualmente arrendado. Su distribución se desarrolla en cinco niveles y no cuenta con garaje privado interior.",
-          "La propiedad se ofrece directamente por la familia propietaria por COP $1.800 millones. Las fotografías, características completas y la opción de solicitar una visita presencial o por videollamada están disponibles en Live Bucaramanga."
+          "La propiedad se ofrece directamente por la familia propietaria por COP $1.600 millones. Las fotografías, características completas y la opción de solicitar una visita presencial o por videollamada están disponibles en Live Bucaramanga."
         ]
       }
     ],
@@ -1299,7 +1299,7 @@ export const englishArticles: Article[] = [
         heading: "A large house available in Altos de Cabecera",
         paragraphs: [
           "Casa 41·111 has approximately 540 m² of built area, seven bedrooms, five bathrooms, a terrace, internal patios and an independent commercial unit that is currently rented. The house is arranged over five levels and does not have a private internal garage.",
-          "The property is offered directly by the owning family for COP $1.8 billion. Photographs, full details and the option to request an in-person or live video viewing are available through Live Bucaramanga."
+          "The property is offered directly by the owning family for COP $1.6 billion. Photographs, full details and the option to request an in-person or live video viewing are available through Live Bucaramanga."
         ]
       }
     ],

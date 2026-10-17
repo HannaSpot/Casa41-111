@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const ASKING_PRICE_COP = 1_800_000_000;
+const ASKING_PRICE_COP = 1_600_000_000;
 const currencies = ["USD", "EUR", "CHF", "GBP", "CAD", "BTC"] as const;
 type Currency = (typeof currencies)[number];
 
@@ -64,7 +64,7 @@ export default function PropertyWidgets({ lang = "es" }: { lang?: "es" | "en" })
         <div className="widgetBody">
           <span>{lang === "es" ? "Precio convertido" : "Converted price"}</span>
           <strong>{converted ? currency === "BTC" ? `${new Intl.NumberFormat(locale, { maximumFractionDigits: 4 }).format(converted)} BTC` : new Intl.NumberFormat(locale, { style: "currency", currency, maximumFractionDigits: 0 }).format(converted) : (lang === "es" ? "Consultando tasa…" : "Loading rate…")}</strong>
-          <small>{lang === "es" ? "Referencia para COP $1.800 millones" : "Reference for COP $1.8 billion"}</small>
+          <small>{lang === "es" ? "Referencia para COP $1.600 millones" : "Reference for COP $1.6 billion"}</small>
         </div>
         <label>
           <span className="srOnly">{lang === "es" ? "Moneda" : "Currency"}</span>
